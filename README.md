@@ -27,7 +27,7 @@ Read the full argument: **[docs/01-mechanisms.md](docs/01-mechanisms.md)**
 
 ## What to do instead
 
-Nine strategies, ordered by leverage. The short form:
+Ten strategies, ordered by leverage. The short form:
 
 | # | Strategy | Defeats |
 | --- | --- | --- |
@@ -111,8 +111,8 @@ Rules and their weights: **[docs/02-tells.md](docs/02-tells.md)**. Every weight 
 ```
 README.md
 docs/01-mechanisms.md     the study: six mechanisms, and what they cost
-docs/02-tells.md          twelve detectables families, weighted, with signatures
-docs/03-strategies.md     nine interventions, what doesn't work, how to test escape
+docs/02-tells.md          twelve detectable families, weighted, with signatures
+docs/03-strategies.md     ten interventions, what doesn't work, how to test escape
 docs/04-design-brief.md   fillable DESIGN.md + session prompts
 docs/05-references.md     primary sources and a claims audit with confidence levels
 tools/stock-ui-scan.mjs   the scanner
