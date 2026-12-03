@@ -110,7 +110,7 @@ Rules and their weights: **[docs/02-tells.md](docs/02-tells.md)**. Every weight 
 
 ```
 README.md
-docs/01-mechanisms.md     the study: five mechanisms, and what they cost
+docs/01-mechanisms.md     the study: six mechanisms, and what they cost
 docs/02-tells.md          twelve detectables families, weighted, with signatures
 docs/03-strategies.md     nine interventions, what doesn't work, how to test escape
 docs/04-design-brief.md   fillable DESIGN.md + session prompts
