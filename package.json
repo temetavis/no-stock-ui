@@ -1,0 +1,16 @@
+{
+  "name": "no-stock-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Why vibe-coded apps converge on one look, and how to interrupt the convergence.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo:stock": "node tools/stock-ui-scan.mjs test/fixtures/stock",
+    "demo:reskin": "node tools/stock-ui-scan.mjs test/fixtures/reskin",
+    "demo:distinct": "node tools/stock-ui-scan.mjs test/fixtures/distinct"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
